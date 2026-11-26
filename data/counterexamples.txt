@@ -1,0 +1,9 @@
+# Counterexamples to the wcol halves of Problems 3.5 and 3.6 (arXiv:2611.33681), k=2
+# Format: undirected graph G as edge list; values are graph-level (max over all orientations).
+# (A) P4: path 3-0-1-2. Edges: 0-1 0-3 1-2.
+#   wcol->_2(P4)=3 (attained e.g. by directed path 3->0->1->2), wcol->+_2(P4)=1 (every orientation acyclic).
+#   3 > 2*1; ceil(3/2)=2 is not attained by wcol->+_2 of any orientation (all equal 1).
+# (B) non-forest, n=6, m=9. Edges: 0-1 0-4 0-5 1-2 2-3 2-5 3-4 3-5 4-5
+#   wcol->_2(G)=5, wcol->+_2(G)=2 (values over orientations {1,2}); 5 > 4; ceil(5/2)=3 not attained.
+# (C) n=7, m=9 (ratio 5/2 at k=3 and k=4): 0-1 0-3 0-6 1-2 1-4 2-3 3-5 4-5 4-6
+#   (B) an orientation attaining wcol->_2=5: arcs 0->1 4->0 5->0 1->2 2->3 2->5 3->4 3->5 5->4

@@ -1,0 +1,2 @@
+P4 (path 3-0-1-2), k=2: wcol_k(G)=3  wcol+_k(G)=1  values of wcol+_k over orientations=[1]  -> 3.5 violated: True;  3.6 target ceil(w/2)=2 attained: False
+6-vertex, 9-edge graph, k=2: wcol_k(G)=5  wcol+_k(G)=2  values of wcol+_k over orientations=[1, 2]  -> 3.5 violated: True;  3.6 target ceil(w/2)=3 attained: False
