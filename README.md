@@ -38,26 +38,26 @@ and the same for $\mathrm{col}$ with $S$.
 
 - **Problem 3.5:** $3 > 2\cdot 1$, so the "in particular" wcol inequality fails.
 - **Problem 3.6:** every orientation has $\overrightarrow{\mathrm{wcol}}^+_2 = 1 \ne \lceil 3/2\rceil = 2$, so it fails too.
-- **The same happens on a graph with cycles.** The 6-vertex graph below has $\overrightarrow{\mathrm{wcol}}_2 = 5$ and $\overrightarrow{\mathrm{wcol}}^+_2 = 2$, a ratio of $5/2$. Its orientations only attain $\overrightarrow{\mathrm{wcol}}^+_2\in\{1,2\}$, never $\lceil 5/2\rceil = 3$.
+- **The same happens on a graph with cycles.** The 6-vertex graph below has $\overrightarrow{\mathrm{wcol}}_2 = 5$ and $\overrightarrow{\mathrm{wcol}}^+_2 = 2$, a ratio of $5/2$. Its orientations only attain $\overrightarrow{\mathrm{wcol}}^+_2\in\lbrace 1,2 \rbrace$, never $\lceil 5/2\rceil = 3$.
 - **No uniform linear $g$ exists.** On directed paths, $\overrightarrow{\mathrm{wcol}}_k$ grows without bound while $\overrightarrow{\mathrm{wcol}}^+_k = 1$. "For any graph $G$, are there $f,g$" literally allows $f,g$ to depend on $G$. That reading is trivially true, since every parameter is at most $|V|$.
 
 ## Hand verification for $P_4 = a - b - c - d$, $k=2$
 
 **$\overrightarrow{\mathrm{wcol}}^+_2(P_4) = 1$.**
 - Every orientation of a forest is acyclic. Take $\sigma$ to be a topological order, so every arc goes from a $\sigma$-earlier to a $\sigma$-later vertex.
-- A directed path starting at $y$ then only visits vertices after $y$. So no $x <_\sigma y$ is reachable, and $W^{2,+}(y)=\{y\}$.
+- A directed path starting at $y$ then only visits vertices after $y$. So no $x <_\sigma y$ is reachable, and $W^{2,+}(y)=\lbrace y \rbrace$.
 - This holds for all 8 orientations, so the maximum over orientations is 1.
 - The same argument gives $\overrightarrow{\mathrm{wcol}}^+_k(F) = \overrightarrow{\mathrm{col}}^+_k(F)=1$ for every forest $F$ and every $k$.
 
 **$\overrightarrow{\mathrm{wcol}}_2(P_4) \ge 3$.**
 - Take the orientation $a\to b\to c\to d$. Each sub-path is directed one way or the other, so $W^{2,+}(y)\cup W^{2,-}(y)$ is exactly the undirected weak 2-reachable set.
 - We show that every $\sigma$ has some $y$ with $|W(y)|\ge 3$.
-  - **First vertex $b$** (the case $c$ is symmetric). Let $y$ be the later of $c$ and $d$; it reaches both of the other two among $\{b,c,d\}$.
-  - **First vertex $a$** (the case $d$ is symmetric). If the last vertex is $b$ or $c$, it sees both of its neighbours. If the last vertex is $d$, then $c\in W(d)$. In addition $b \in W(d)$ when $c>_\sigma b$, and otherwise $W(b)\supseteq\{a,b,c\}$.
+  - **First vertex $b$** (the case $c$ is symmetric). Let $y$ be the later of $c$ and $d$; it reaches both of the other two among $\lbrace b,c,d \rbrace$.
+  - **First vertex $a$** (the case $d$ is symmetric). If the last vertex is $b$ or $c$, it sees both of its neighbours. If the last vertex is $d$, then $c\in W(d)$. In addition $b \in W(d)$ when $c>_\sigma b$, and otherwise $W(b)\supseteq\lbrace a,b,c \rbrace$.
 
 **$\overrightarrow{\mathrm{wcol}}_2(P_4) \le 3$.**
 - In any orientation, the directed reachable sets are contained in the undirected ones, so the value is at most $\mathrm{wcol}_2(P_4)$.
-- That value is 3, attained by $\sigma=(b,c,a,d)$: $W(b)=\{b\}$, $W(c)=\{b,c\}$, $W(a)=\{a,b\}$ and $W(d)=\{b,c,d\}$.
+- That value is 3, attained by $\sigma=(b,c,a,d)$: $W(b)=\lbrace b \rbrace$, $W(c)=\lbrace b,c \rbrace$, $W(a)=\lbrace a,b \rbrace$ and $W(d)=\lbrace b,c,d \rbrace$.
 
 **The col half on $P_4$ is fine.** $\overrightarrow{\mathrm{col}}_k(P_4)=2 \le 2\cdot 1$, and $\lceil 2/2\rceil = 1$ is attained.
 
